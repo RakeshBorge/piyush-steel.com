@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.piyush-steel.com/sitemap.xml
+Sitemap: https://www.piyush-steel.com/images_sitemap.xml

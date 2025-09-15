@@ -1,0 +1,266 @@
+RewriteEngine on
+RewriteCond %{HTTPS} off
+
+RewriteCond %{HTTP_HOST} ^piyush-steel.com [NC]
+RewriteRule ^(.*)$ https://www.piyush-steel.com/$1 [L,R=301]
+
+RewriteCond %{HTTPS} on
+RewriteCond %{HTTP_HOST} ^piyush-steel.com [NC]
+RewriteRule ^(.*)$ https://www.piyush-steel.com/$1 [L,R=301]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^www\.piyush-steel.com [NC]
+RewriteRule ^(.*)$ https://www.piyush-steel.com/$1 [L,R=301]
+
+RewriteCond %{THE_REQUEST} ^.*/index.html
+RewriteRule ^(.*)index.html$ https://www.piyush-steel.com/$1 [R=301,L]
+
+<Files "astm-a519.pdf">
+    Header set X-Robots-Tag "noindex, nofollow"
+</Files>
+
+Redirect	301	/904l-astm-b677-pipes-tubes.html	/stainless-steel-904l-pipes-supplier-manufacturer.html
+Redirect	301	/alloy-20-astm-729-pipes-tubes.html	/alloy-20-pipes-supplier-manufacturer.html
+Redirect	301	/alloy-steel-pipes-tubes.html	/alloy-steel-pipes-supplier-manufacturer.html
+Redirect	301	/api-5l-gr-b-carbon-steel-erw-pipes-tubes.html	/api-5l-grade-b-carbon-steel-welded-pipes-supplier-manufacturer.html
+Redirect	301	/api-5l-gr-b-carbon-steel-seamless-pipes-tubes.html	/api-5l-grade-b-carbon-steel-seamless-pipes-supplier-manufacturer.html
+Redirect	301	/api-5l-gr-b-psl-1-pipe.html	/api-5l-grade-b-carbon-steel-saw-pipes-supplier-manufacturer.html
+Redirect	301	/api-5l-x42-psl-1-pipe.html	/api-5l-x42-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x42-psl-2-pipe.html	/api-5l-x42-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x46-psl-1-pipe.html	/api-5l-x46-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x46-psl-2-pipe.html	/api-5l-x46-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x52-psl-1-pipe.html	/api-5l-x52-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x52-psl-2-pipe.html	/api-5l-x52-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x56-psl-1-pipe.html	/api-5l-x56-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x56-psl-2-pipe.html	/api-5l-x56-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x60-psl-1-pipe.html	/api-5l-x60-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x60-psl-2-pipe.html	/api-5l-x60-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x65-psl-1-pipe.html	/api-5l-x65-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x65-psl-2-pipe.html	/api-5l-x65-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x70-psl-1-pipe.html	/api-5l-x70-line-pipe-supplier-manufacturer.html
+Redirect	301	/api-5l-x70-psl-2-pipe.html	/api-5l-x70-line-pipe-supplier-manufacturer.html
+Redirect	301	/astm-a106-gr-b-c-carbon-steel-pipes-tubes.html	/astm-a106-gr-b-carbon-steel-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp304h-stainless-steel-pipes-tubes.html	/stainless-steel-304h-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp304l-stainless-steel-pipes-tubes.html	/stainless-steel-304l-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp304-stainless-steel-pipes-tubes.html	/stainless-steel-304-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp310s-stainless-steel-pipes-tubes.html	/stainless-steel-310s-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp310-stainless-steel-pipes-tubes.html	/stainless-steel-310-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp316h-stainless-steel-pipes-tubes.html	/stainless-steel-316h-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp316l-stainless-steel-pipes-tubes.html	/stainless-steel-316l-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp316-stainless-steel-pipes-tubes.html	/stainless-steel-316-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp317l-stainless-steel-pipes-tubes.html	/stainless-steel-317l-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp321h-stainless-steel-pipes-tubes.html	/stainless-steel-321h-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp321-stainless-steel-pipes-tubes.html	/stainless-steel-321-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp347-stainless-steel-pipes-tubes.html	/stainless-steel-347-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp446-stainless-steel-pipes-tubes.html	/stainless-steel-446-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a269-a213-a249-a358-tp-254-smo-stainless-steel-pipes-tubes.html	/stainless-steel-254-smo-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a269-a213-a249-a358-tp-347h-stainless-steel-seamless-pipes.html	/stainless-steel-347h-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a333-gr-3-6-low-temperature-carbon-steel-seamless-pipes.html	/astm-a333-gr-3-low-temperature-carbon-steel-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a53-gr-b-carbon-steel-pipes.html	/astm-a53-gr-b-carbon-steel-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a790-a789-saf-2205-duplex-steel-pipes-tubes.html	/duplex-steel-2205-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a790-a789-saf-2507-super-duplex-steel-pipes-tubes.html	/super-duplex-steel-2507-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a790-a789-uns-s32760-super-duplex-steel-pipes-tubes.html	/super-duplex-steel-uns-s32760-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a790-a789-zeron-100-super-duplex-steel-pipes-tubes.html	/super-duplex-steel-zeron-100-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b163-incoloy-825-seamless-pipe-tubes.html	/incoloy-825-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b163-inconel-600-seamless-pipe-tubes.html	/hastelloy-b2-astm-b335-round-bar-rods.html
+Redirect	301	/astm-b167-inconel-601-seamless-pipe-tubes.html	/inconel-601-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b407-incoloy-800h-seamless-pipe-tubes.html	/incoloy-800h-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b407-incoloy-800ht-seamless-pipe-tubes.html	/incoloy-800ht-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b407-incoloy-800-seamless-pipe-tubes.html	/incoloy-800-pipes-supplier-manufacturer.html
+Redirect	301	/astm-b444-inconel-625-seamless-pipe-tubes.html	/inconel-625-pipes-supplier-manufacturer.html
+Redirect	301	/buttweld-asme-b169-1-5d-elbow.html	/buttweld-asme-b16-9-1-5d-elbow.html
+Redirect	301	/buttweld-asme-b169-180-long-radius-elbow.html	/buttweld-asme-b16-9-180-long-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-180-short-radius-elbow.html	/buttweld-asme-b16-9-180-short-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-1d-elbow.html	/buttweld-asme-b16-9-1d-elbow.html
+Redirect	301	/buttweld-asme-b169-3d-elbow.html	/buttweld-asme-b16-9-3d-elbow.html
+Redirect	301	/buttweld-asme-b169-45-long-radius-elbow.html	/buttweld-asme-b16-9-45-long-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-45-short-radius-elbow.html	/buttweld-asme-b16-9-45-short-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-5d-elbow.html	/buttweld-asme-b16-9-5d-elbow.html
+Redirect	301	/buttweld-asme-b169-90-long-radius-elbow.html	/buttweld-asme-b16-9-90-long-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-90-short-radius-elbow.html	/buttweld-asme-b16-9-90-short-radius-elbow.html
+Redirect	301	/buttweld-asme-b169-barrel-nipple.html	/buttweld-asme-b16-9-barrel-nipple.html
+Redirect	301	/buttweld-asme-b169-bend.html	/buttweld-asme-b16-9-bend.html
+Redirect	301	/buttweld-asme-b169-collar.html	/buttweld-asme-b16-9-collar.html
+Redirect	301	/buttweld-asme-b169-concentric-reducer.html	/buttweld-asme-b16-9-concentric-reducer.html
+Redirect	301	/buttweld-asme-b169-eccentric-reducer.html	/buttweld-asme-b16-9-eccentric-reducer.html
+Redirect	301	/buttweld-asme-b169-end-cap.html	/buttweld-asme-b16-9-end-cap.html
+Redirect	301	/buttweld-asme-b169-equal-cross.html	/buttweld-asme-b16-9-equal-cross.html
+Redirect	301	/buttweld-asme-b169-equal-tee.html	/buttweld-asme-b16-9-equal-tee.html
+Redirect	301	/buttweld-asme-b169-lateral.html	/buttweld-asme-b16-9-lateral-tee.html
+Redirect	301	/buttweld-asme-b169-long-radius-bend.html	/buttweld-asme-b16-9-long-radius-bend.html
+Redirect	301	/buttweld-asme-b169-long-stub-end.html	/buttweld-asme-b16-9-long-stub-end.html
+Redirect	301	/buttweld-asme-b169-piggable-bend.html	/buttweld-asme-b16-9-piggable-bend.html
+Redirect	301	/buttweld-asme-b169-pipe-cap.html	/buttweld-asme-b16-9-pipe-cap.html
+Redirect	301	/buttweld-asme-b169-pipe-nipples.html	/buttweld-asme-b16-9-pipe-nipples.html
+Redirect	301	/buttweld-asme-b169-reducers.html	/buttweld-asme-b16-9-reducers.html
+Redirect	301	/buttweld-asme-b169-reducing-cross.html	/buttweld-asme-b16-9-reducing-cross.html
+Redirect	301	/buttweld-asme-b169-reducing-nipple.html	/buttweld-asme-b16-9-reducing-nipple.html
+Redirect	301	/buttweld-asme-b169-reducing-outlet-tee-crosses.html	/buttweld-asme-b16-9-reducing-outlet-tee-crosses.html
+Redirect	301	/buttweld-asme-b169-reducing-tee.html	/buttweld-asme-b16-9-reducing-tee.html
+Redirect	301	/buttweld-asme-b169-seamless-180-returns.html	/buttweld-asme-b16-9-seamless-180-returns.html
+Redirect	301	/buttweld-asme-b169-seamless-45-90-elbow.html	/buttweld-asme-b16-9-seamless-45-90-elbow.html
+Redirect	301	/buttweld-asme-b169-short-stub-end.html	/buttweld-asme-b16-9-short-stub-end.html
+Redirect	301	/buttweld-asme-b169-straight-tees-crosses.html	/buttweld-asme-b16-9-straight-tees-crosses.html
+Redirect	301	/buttweld-asme-b169-stub-end.html	/buttweld-asme-b16-9-lapjoint-stub-end.html
+Redirect	301	/buttweld-asme-b169-swedge-nipple.html	/buttweld-asme-b16-9-swedge-nipple.html
+Redirect	301	/buttweld-asme-b169-welded-elbow.html	/buttweld-asme-b16-9-welded-elbow.html
+Redirect	301	/carbon-steel-pipes-tubes.html	/carbon-steel-pipes-supplier-manufacturer.html
+Redirect	301	/duplex-steel-uns-s31803-pipes-tubes.html	/duplex-steel-uns-s31803-pipes-supplier-manufacturer.html
+Redirect	301	/duplex-steel-uns-s32205-pipes-tubes.html	/duplex-steel-uns-s32205-pipes-supplier-manufacturer.html
+Redirect	301	/hastelloy-c22-astm-b622-pipes-tubes.html	/hastelloy-c22-pipes-supplier-manufacturer.html
+Redirect	301	/hastelloy-c276-astm-b622-pipes-tubes.html	/hastelloy-c276-pipes-supplier-manufacturer.html
+Redirect	301	/nickel-alloy-200-astm-b161-pipes-tubes.html	/nickel-alloy-200-pipes-supplier-manufacturer.html
+Redirect	301	/nickel-alloy-201-astm-b163-pipes-tubes.html	/nickel-alloy-201-pipes-supplier-manufacturer.html
+Redirect	301	/stainless-steel-pipes-tubes.html	/stainless-steel-pipes-supplier-manufacturer.html
+Redirect	301	/stm-a312-a213-a249-tp316ti-stainless-steel-pipes-tubes.html	/stainless-steel-316ti-pipes-supplier-manufacturer.html
+Redirect	301	/super-duplex-steel-uns-s32750-pipes-tubes.html	/super-duplex-steel-uns-s32750-pipes-supplier-manufacturer.html
+Redirect	301	/monel-400-astm-b163-pipes-tubes.html	/monel-400-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp310-moln-stainless-steel-pipes-tubes.html	/stainless-steel-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a312-a213-a249-tp316l-ug-stainless-steel-pipes-tubes.html	/stainless-steel-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a335-gr-p1-alloy-steel-seamless-efw-pipes.html	/alloy-steel-pipes-supplier-manufacturer.html
+Redirect	301	/hastelloy-b2-astm-b622-pipes-tubes.html	/hastelloy-c276-pipes-supplier-manufacturer.html
+Redirect	301	/super-duplex-steel-uns-s32950-pipes-tubes.html	/super-duplex-steel-uns-s32750-pipes-supplier-manufacturer.html
+Redirect	301	/astm-a182-f1-alloy-steel-flanges.html	/alloy-steel-flanges.html
+Redirect	301	/astm-a182-f1-alloy-steel-forged-fittings.html	/alloy-steel-forged-fittings.html
+Redirect	301	/super-duplex-steel-uns-s32950-forged-fittings.html	/super-duplex-steel-uns-s32750-forged-fittings.html
+Redirect	301	/904l-astm-a182-socket-weld-fittings.html	/904l-astm-a182-threaded-fittings.html
+Redirect	301	/monel-K500-astm-b865-rods.html	/monel-K500-astm-b865-bar.html
+Redirect	301	/super-duplex-steel-uns-s32950-round-bar.html	/super-duplex-steel-uns-s32750-round-bar.html
+Redirect	301	/astm-b425-incoloy-925-bars-rods-wires.html	/astm-b408-incoloy-800-bars-rods-wires.html
+Redirect	301	/aisi-4145-round-bar.html	/index.html
+Redirect	301	/aisi-52100-round-bar.html	/index.html
+Redirect	301	/carbon-steel-fasteners.html	/index.html
+Redirect	301	/monel-400-astm-b164-wire.html	/monel-400-astm-b164-round-bars-rods.html
+Redirect	301	/hastelloy-c276-astm-b574-wire.html	/hastelloy-c276-astm-b574-round-bar-rods.html
+Redirect	301	/hastelloy-c22-astm-b574-wire.html	/hastelloy-c22-astm-b574-round-bar-rods.html
+Redirect	301	/hastelloy-B2-astm-b335-wire.html	/hastelloy-b2-astm-b335-round-bar-rods.html
+Redirect	301	/nickel-alloy-200-astm-b160-wire.html	/nickel-alloy-200-astm-b160-round-bars-rods.html
+Redirect	301	/nickel-alloy-201-astm-b160-wire.html	/nickel-alloy-201-astm-b160-round-bars-rods.html
+Redirect	301	/904l-astm-b649-wire.html	/904l-astm-b649-round-bar-rods.html
+Redirect	301	/alloy-20-astm-b473-wire.html	/alloy-20-astm-b473-round-bar-rods.html
+Redirect	301	/manufacturing-products.html	/material.html
+Redirect	301	/aisi-4130-buttweld-fittings.html	/aisi-4130-elbow-fittings.html
+Redirect	301	/253-ma-plates.html	/253-ma-uns-s30815-plates.html
+
+Redirect    301 /253-ma-uns-s30815-plates.html  /253-ma-uns-s30815-plates-supplier-manufacturer.html
+Redirect	301	/415-astm-a182-round-bar-rods.html	/carbon-steel-products.html
+Redirect	301	/904L-astm-b366-buttweld-fittings.html	/carbon-steel-products.html
+Redirect	301	/a213-t1-t5-t9-t91-alloy-steel-seamless-pipes-tubes.html	/alloy-steel-products.html
+Redirect	301	/aisi-904l-astm-b649-round-bar-rods.html	/carbon-steel-products.html
+Redirect	301	/alloy-20-astm-b366-Socket-weld-fittings.html	/carbon-steel-products.html
+Redirect	301	/asme-b16-11-threaded-fitting-full...	/carbon-steel-products.html
+Redirect	301	/astm-a234-wp1-alloy-steel-pipe-fittings.html	/carbon-steel-products.html
+Redirect	301	/astm-a234-wpb-carbon-steel-pipe-fittings.html	/carbon-steel-products.html
+Redirect	301	/astm-a29-34crnimo6-16582-round-bars.html	/carbon-steel-products.html
+Redirect	301	/astm-a312-a213-a249-tp316ti-stainless-steel-pipes-tubes.html	/carbon-steel-products.html
+Redirect	301	/astm-a335-gr-p11-alloy-steel-seamless-pipes-tubes.html	/carbon-steel-products.html
+Redirect	301	/astm-b366-inconel-600-threaded-fittings.html	/carbon-steel-products.html
+Redirect	301	/buttweld-asme-b169-lapjoint-stub-end.html	/carbon-steel-products.html
+Redirect	301	/carbon-steel-buttweld-fittings.html	/carbon-steel-products.html
+Redirect	301	/hastelloy-b2-astm-b366-flanges.html	/material.html
+Redirect	301	/hastelloy-c276-astm-b366-threaded-fittings.html	/material.html
+Redirect	301	/monel-400-astm-b366-flanges.html	/material.html
+Redirect	301	/nickel-alloy-200-astm-b366-threaded-fittings.html	/material.html
+Redirect	301	/super-duplex-steel-uns-s32950-buttweld-fittings.html	/material.html
+Redirect	301	/super-duplex-steel-uns-s32950-flanges.html	/material.html
+Redirect	301	/super-duplex-steel-uns-s32950-sheets-plates.html	/material.html
+Redirect	301	/titanium-grade1-astm-b348-round-bars-rods.html	/material.html
+Redirect	301	/titanium-grade2-astm-b348-round-bars-rods.html	/material.html
+Redirect	301	/titanium-grade3-astm-b348-round-bars-rods.html	/material.html
+Redirect	301	/titanium-grade5-astm-b348-round-bars-rods.html	/material.html
+Redirect    301 /astm-a182-f61-round-bars.html  /astm-a182-f61-round-bar.html
+
+
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Images
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+
+  # Video
+  ExpiresByType video/mp4 "access plus 1 year"
+  ExpiresByType video/mpeg "access plus 1 year"
+
+  # CSS, JavaScript
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+
+  # Others
+  ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType application/x-shockwave-flash "access plus 1 month"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  # Compress HTML, CSS, JavaScript, Text, XML and fonts
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+  AddOutputFilterByType DEFLATE application/x-font
+  AddOutputFilterByType DEFLATE application/x-font-opentype
+  AddOutputFilterByType DEFLATE application/x-font-otf
+  AddOutputFilterByType DEFLATE application/x-font-truetype
+  AddOutputFilterByType DEFLATE application/x-font-ttf
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE font/opentype
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE image/x-icon
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+
+  # Remove browser bugs (only needed for really old browsers)
+  BrowserMatch ^Mozilla/4 gzip-only-text/html
+  BrowserMatch ^Mozilla/4\.0[678] no-gzip
+  BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+  Header append Vary User-Agent
+</IfModule>
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php7_module>
+   php_flag display_errors Off
+   php_value max_execution_time 900
+   php_value max_input_time 600
+   php_value max_input_vars 2000
+   php_value memory_limit 512M
+   php_value post_max_size 128M
+   php_value session.gc_maxlifetime 1440
+   php_value session.save_path "/var/cpanel/php/sessions/ea-php74"
+   php_value upload_max_filesize 512M
+   php_flag zlib.output_compression On
+</IfModule>
+<IfModule lsapi_module>
+   php_flag display_errors Off
+   php_value max_execution_time 900
+   php_value max_input_time 600
+   php_value max_input_vars 2000
+   php_value memory_limit 512M
+   php_value post_max_size 128M
+   php_value session.gc_maxlifetime 1440
+   php_value session.save_path "/var/cpanel/php/sessions/ea-php74"
+   php_value upload_max_filesize 512M
+   php_flag zlib.output_compression On
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php74” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php74 .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
